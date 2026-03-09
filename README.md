@@ -1,6 +1,7 @@
 This repository contains code used in the article
 
-Capacity of Non-separable Networks with Restricted Adversaries
+**Capacity of Non-separable Networks with Restricted Adversaries**
+
 by Christopher Hojny, Altan B. K&#x131;l&#x131;&ccedil;,
 Sascha Kurz, and Alberto Ravagani.
 
